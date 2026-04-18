@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agricultural Information Hub</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <style>
+        /* Only what Bootstrap cannot do */
+        .card-img-top {
+            height: 155px;
+            object-fit: cover;
+        }
+
+        .nav-tabs-green .nav-link {
+            color: #5d4037;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        .nav-tabs-green .nav-link.active {
+            background-color: #2e7d32;
+            color: #fff;
+            border-color: #2e7d32;
+        }
+
+        .border-start-green {
+            border-left: 4px solid #2e7d32 !important;
+        }
+
+        .crop-info span {
+            display: block;
+            font-size: 0.78rem;
+        }
+
+        footer a {
+            display: block;
+            margin-bottom: 4px;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-dark">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm bg-success">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white" href="#home">
+                <i class="bi bi-tree-fill me-2"></i>AgriHub
+            </a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#guides">Farming Guides</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#crops">Crop Details</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#pest">Pest Control</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="bg-success bg-opacity-10 border-bottom border-success border-3 py-5" id="home">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-6">
+                    <p class="text-uppercase fw-bold text-secondary small mb-2" style="letter-spacing:1px;">Agricultural
+                        Information Hub</p>
+                    <h1 class="text-success fw-bold mb-3">Your Resource for Modern Farming Knowledge</h1>
+                    <p class="text-secondary mb-4">Access farming guides, crop profiles, and pest control strategies —
+                        all in one place to help farmers grow better.</p>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <a href="#guides" class="btn btn-success px-4">Explore Guides</a>
+                        <a href="#contact" class="btn btn-outline-success">Get Expert Advice</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700&q=80" alt="Farm field"
+                        class="img-fluid rounded shadow-sm w-100" style="max-height:270px;object-fit:cover;" />
+                </div>
+            </div>
+
+            <!-- Featured Cards -->
+            <div class="row g-3 mt-4">
+                <div class="col-md-4">
+                    <div class="card border-success h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&q=80"
+                            alt="Farming Guide" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Farming Guides</h6>
+                            <p class="card-text text-secondary small">Step-by-step tutorials on techniques, seasonal
+                                practices, and best farming methods.</p>
+                            <a href="#guides" class="text-success fw-semibold small text-decoration-none">Browse Guides
+                                <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-success h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=500&q=80"
+                            alt="Crop Details" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Crop Details</h6>
+                            <p class="card-text text-secondary small">Profiles for grains, fruits, vegetables, and cash
+                                crops with cultivation information.</p>
+                            <a href="#crops" class="text-success fw-semibold small text-decoration-none">View Crops <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-success h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1601170862516-7ea2f8d5c00f?w=500&q=80"
+                            alt="Pest Control" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Pest Control</h6>
+                            <p class="card-text text-secondary small">Integrated pest management, organic remedies, and
+                                early detection tips.</p>
+                            <a href="#pest" class="text-success fw-semibold small text-decoration-none">Learn More <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FARMING GUIDES -->
+    <section class="py-5" id="guides">
+        <div class="container">
+            <h2 class="fw-bold text-success border-start-green ps-3 mb-1">Farming Guides</h2>
+            <p class="text-secondary small mb-4">Guides covering techniques, seasons, and farming methods</p>
+
+            <ul class="nav nav-tabs-green mb-4" id="guideTabs">
+                <li class="nav-item"><a class="nav-link active" data-filter="all" href="#">All</a></li>
+                <li class="nav-item"><a class="nav-link" data-filter="grain" href="#">Grain</a></li>
+                <li class="nav-item"><a class="nav-link" data-filter="vegetable" href="#">Vegetable</a></li>
+                <li class="nav-item"><a class="nav-link" data-filter="organic" href="#">Organic</a></li>
+            </ul>
+
+            <div class="row g-3" id="guideCards">
+
+                <div class="col-md-6 col-lg-4 guide-item" data-cat="grain">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=500&q=80" alt="Rice"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <span
+                                class="badge bg-success bg-opacity-10 text-success fw-semibold mb-2 rounded-pill px-3 small">Grain</span>
+                            <h6 class="card-title">Rice Cultivation — Kharif Season</h6>
+                            <p class="card-text text-secondary small">Land preparation, seed selection, irrigation
+                                management, and harvesting for paddy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 guide-item" data-cat="organic vegetable">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=500&q=80" alt="Organic"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <span
+                                class="badge bg-success bg-opacity-10 text-success fw-semibold mb-2 rounded-pill px-3 small">Organic</span>
+                            <h6 class="card-title">Organic Vegetable Bed Preparation</h6>
+                            <p class="card-text text-secondary small">Build nutrient-rich raised beds for year-round
+                                vegetable production without chemicals.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 guide-item" data-cat="grain">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=500&q=80" alt="Wheat"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <span
+                                class="badge bg-success bg-opacity-10 text-success fw-semibold mb-2 rounded-pill px-3 small">Grain</span>
+                            <h6 class="card-title">Wheat Farming — Rabi Season</h6>
+                            <p class="card-text text-secondary small">Optimized wheat growing practices for maximum
+                                yield in winter season.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 guide-item" data-cat="vegetable">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1592921870789-04563d55041c?w=500&q=80" alt="Tomato"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <span
+                                class="badge bg-success bg-opacity-10 text-success fw-semibold mb-2 rounded-pill px-3 small">Vegetable</span>
+                            <h6 class="card-title">Tomato Cultivation Best Practices</h6>
+                            <p class="card-text text-secondary small">From nursery to harvest — everything needed for a
+                                healthy tomato crop.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 guide-item" data-cat="organic">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&q=80" alt="Compost"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <span
+                                class="badge bg-success bg-opacity-10 text-success fw-semibold mb-2 rounded-pill px-3 small">Organic</span>
+                            <h6 class="card-title">Composting & Natural Fertilizer</h6>
+                            <p class="card-text text-secondary small">Make quality compost and bio-fertilizers at home
+                                for sustainable farming.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 guide-item" data-cat="grain">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Maize"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <span
+                                class="badge bg-success bg-opacity-10 text-success fw-semibold mb-2 rounded-pill px-3 small">Grain</span>
+                            <h6 class="card-title">Maize (Corn) Growing Guide</h6>
+                            <p class="card-text text-secondary small">Practical guide for commercial maize farming from
+                                planting to post-harvest handling.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <hr class="my-0 border-secondary-subtle" />
+
+    <!-- CROP DETAILS -->
+    <section class="py-5" id="crops">
+        <div class="container">
+            <h2 class="fw-bold text-success border-start-green ps-3 mb-1">Crop Details</h2>
+            <p class="text-secondary small mb-4">Profiles for major crop categories</p>
+
+            <ul class="nav nav-tabs-green mb-4" id="cropTabs">
+                <li class="nav-item"><a class="nav-link active" href="#" data-crop="grains">Grains</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-crop="vegetables">Vegetables</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-crop="fruits">Fruits</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" data-crop="cash">Cash Crops</a></li>
+            </ul>
+
+            <!-- GRAINS -->
+            <div class="row g-3 crop-section" id="grains">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=400&q=80" alt="Rice"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Rice (Paddy)</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Kharif</span><span>Harvest: 110–150 days</span>
+                                <span>Soil: Clay loam</span><span>Yield: 4–6 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400&q=80" alt="Wheat"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Wheat</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Rabi</span><span>Harvest: 100–130 days</span>
+                                <span>Soil: Loam</span><span>Yield: 3–5 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Maize"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Maize</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Kharif</span><span>Harvest: 80–110 days</span>
+                                <span>Soil: Sandy loam</span><span>Yield: 5–8 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=400&q=80" alt="Lentil"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Lentil (Masur)</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Rabi</span><span>Harvest: 90–120 days</span>
+                                <span>Soil: Sandy loam</span><span>Yield: 1–2 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VEGETABLES -->
+            <div class="row g-3 crop-section d-none" id="vegetables">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1592921870789-04563d55041c?w=400&q=80" alt="Tomato"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Tomato</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Winter</span><span>Harvest: 60–80 days</span>
+                                <span>Soil: Loam</span><span>Yield: 20–40 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&q=80" alt="Potato"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Potato</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Rabi</span><span>Harvest: 70–120 days</span>
+                                <span>Soil: Sandy loam</span><span>Yield: 20–35 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1508747703725-719777637510?w=400&q=80" alt="Onion"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Onion</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Winter</span><span>Harvest: 90–120 days</span>
+                                <span>Soil: Loam</span><span>Yield: 15–25 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&q=80" alt="Spinach"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Spinach</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Winter</span><span>Harvest: 40–50 days</span>
+                                <span>Soil: Rich loam</span><span>Yield: 10–15 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FRUITS -->
+            <div class="row g-3 crop-section d-none" id="fruits">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&q=80" alt="Banana"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Banana</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Year-round</span><span>Harvest: 10–15 months</span>
+                                <span>Soil: Rich loam</span><span>Yield: 20–30 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=400&q=80" alt="Mango"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Mango</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Summer</span><span>Harvest: 5–6 yrs (first)</span>
+                                <span>Soil: Deep alluvial</span><span>Yield: 5–10 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=400&q=80" alt="Lemon"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Lemon / Citrus</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Year-round</span><span>Harvest: 3–5 yrs (first)</span>
+                                <span>Soil: Sandy loam</span><span>Yield: 8–15 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1536613600964-06ff94a1b3f1?w=400&q=80" alt="Guava"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Guava</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Year-round</span><span>Harvest: 2–3 yrs (first)</span>
+                                <span>Soil: Sandy to clay</span><span>Yield: 15–20 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CASH CROPS -->
+            <div class="row g-3 crop-section d-none" id="cash">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=400&q=80" alt="Jute"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Jute</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Kharif</span><span>Harvest: 100–120 days</span>
+                                <span>Soil: Alluvial</span><span>Yield: 2–3 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1593618998160-7f7346b700e0?w=400&q=80"
+                            alt="Sugarcane" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Sugarcane</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Annual</span><span>Harvest: 12–18 months</span>
+                                <span>Soil: Deep loam</span><span>Yield: 70–100 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&q=80" alt="Sunflower"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Sunflower</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Kharif/Rabi</span><span>Harvest: 90–110 days</span>
+                                <span>Soil: Loam</span><span>Yield: 1.5–2.5 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1591022747800-8db7c0d48783?w=400&q=80" alt="Mustard"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title text-success">Mustard</h6>
+                            <div class="crop-info text-secondary">
+                                <span>Season: Rabi</span><span>Harvest: 90–120 days</span>
+                                <span>Soil: Sandy loam</span><span>Yield: 1–1.5 t/ha</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="my-0 border-secondary-subtle" />
+
+    <!-- PEST CONTROL -->
+    <section class="py-5" id="pest">
+        <div class="container">
+            <h2 class="fw-bold text-success border-start-green ps-3 mb-1">Pest Control Strategies</h2>
+            <p class="text-secondary small mb-4">IPM strategies, biological controls, and organic remedies</p>
+
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=500&q=80" alt="IPM"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title">Integrated Pest Management</h6>
+                            <p class="card-text text-secondary small">Monitor fields regularly, establish economic
+                                thresholds, and prefer biological controls before chemical intervention.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&q=80"
+                            alt="Biological" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title">Biological Control</h6>
+                            <p class="card-text text-secondary small">Use natural predators, Bacillus thuringiensis
+                                (Bt), and Trichoderma to manage pests without harmful chemicals.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=500&q=80" alt="Organic"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title">Organic Remedies</h6>
+                            <p class="card-text text-secondary small">Garlic-chili spray, neem oil, wood ash, and other
+                                natural solutions for eco-friendly pest control.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=500&q=80"
+                            alt="Early Detection" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title">Early Detection</h6>
+                            <p class="card-text text-secondary small">Inspect leaves, stems, and roots weekly. Use
+                                yellow sticky traps and act within 48 hours of first symptoms.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=500&q=80" alt="Cultural"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title">Cultural Practices</h6>
+                            <p class="card-text text-secondary small">Crop rotation, proper spacing, resistant
+                                varieties, and removal of infected debris to prevent pest buildup.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1601170862516-7ea2f8d5c00f?w=500&q=80"
+                            alt="Chemical" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="card-title">Chemical Control (Last Resort)</h6>
+                            <p class="card-text text-secondary small">Apply approved pesticides only when pest levels
+                                exceed thresholds. Follow label instructions and safety protocols.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="my-0 border-secondary-subtle" />
+
+    <!-- CONTACT -->
+    <section class="bg-light border-top border-success border-3 py-5" id="contact">
+        <div class="container">
+            <h2 class="fw-bold text-success border-start-green ps-3 mb-1">Contact Us</h2>
+            <p class="text-secondary small mb-4">Submit inquiries or seek advice from our agricultural experts</p>
+
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="card border shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold small text-secondary">Full Name *</label>
+                                    <input type="text" class="form-control" id="fname" placeholder="Your full name" />
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold small text-secondary">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" placeholder="you@email.com" />
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold small text-secondary">Topic</label>
+                                    <input type="text" class="form-control" id="topic"
+                                        placeholder="e.g. Rice pest problem" />
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold small text-secondary">Expertise Level</label>
+                                    <select class="form-select" id="expertise">
+                                        <option value="">Select level</option>
+                                        <option>Beginner Farmer</option>
+                                        <option>Experienced Farmer</option>
+                                        <option>Agricultural Student</option>
+                                        <option>Extension Officer</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold small text-secondary">Message *</label>
+                                    <textarea class="form-control" id="message" rows="4"
+                                        placeholder="Describe your question..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold small text-secondary">Attachment
+                                        (Optional)</label>
+                                    <input type="file" class="form-control" id="attachment"
+                                        accept="image/*,.pdf,.doc,.docx" />
+                                </div>
+                                <div class="col-12">
+                                    <button type="button" class="btn btn-success px-4" onclick="handleSubmit()">
+                                        <i class="bi bi-send me-2"></i>Send Inquiry
+                                    </button>
+                                </div>
+                                <div class="col-12" id="successMsg" style="display:none;">
+                                    <div class="alert alert-success py-2 small mb-0">
+                                        Inquiry submitted. We will respond within 1–2 business days.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card border shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h6 class="fw-bold text-success mb-3">Direct Contact</h6>
+                            <p class="small mb-2"><i class="bi bi-geo-alt-fill text-success me-2"></i>Dept. of
+                                Agricultural Extension, Dhaka, Bangladesh</p>
+                            <p class="small mb-2"><i class="bi bi-telephone-fill text-success me-2"></i>Helpline:
+                                <strong>16123</strong> (Mon–Fri, 9–5)</p>
+                            <p class="small mb-2"><i
+                                    class="bi bi-envelope-fill text-success me-2"></i>info@agrihub.gov.bd</p>
+                            <p class="small mb-0"><i class="bi bi-globe text-success me-2"></i>www.agrihub.gov.bd</p>
+                            <hr class="border-secondary-subtle" />
+                            <p class="small text-secondary mb-0">Field visits available Tuesdays & Thursdays through
+                                your local Upazila Agricultural Office.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-success text-white py-4">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-md-5">
+                    <h6 class="fw-bold"><i class="bi bi-tree-fill me-2"></i>Agricultural Information Hub</h6>
+                    <p class="small text-white-50 mb-0">Reliable agricultural knowledge to support farmers and promote
+                        sustainable food production in Bangladesh.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold">Navigation</h6>
+                    <a href="#home" class="text-white-50 text-decoration-none">Home</a>
+                    <a href="#guides" class="text-white-50 text-decoration-none">Farming Guides</a>
+                    <a href="#crops" class="text-white-50 text-decoration-none">Crop Details</a>
+                    <a href="#pest" class="text-white-50 text-decoration-none">Pest Control</a>
+                    <a href="#contact" class="text-white-50 text-decoration-none">Contact</a>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="fw-bold">Crop Categories</h6>
+                    <a href="#crops" class="text-white-50 text-decoration-none">Grains & Cereals</a>
+                    <a href="#crops" class="text-white-50 text-decoration-none">Vegetables</a>
+                    <a href="#crops" class="text-white-50 text-decoration-none">Fruits</a>
+                    <a href="#crops" class="text-white-50 text-decoration-none">Cash Crops</a>
+                </div>
+            </div>
+            <hr class="border-white border-opacity-25 mt-4 mb-3" />
+            <p class="text-center text-white-50 small mb-0">
+                &copy; 2025 Agricultural Information Hub &nbsp;|&nbsp; Department of Agricultural Extension, Bangladesh
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Guide filter
+        document.querySelectorAll('#guideTabs .nav-link').forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelectorAll('#guideTabs .nav-link').forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+                var filter = this.getAttribute('data-filter');
+                document.querySelectorAll('.guide-item').forEach(function (item) {
+                    item.style.display = (filter === 'all' || item.getAttribute('data-cat').includes(filter)) ? '' : 'none';
+                });
+            });
+        });
+
+        // Crop tabs
+        document.querySelectorAll('#cropTabs .nav-link').forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelectorAll('#cropTabs .nav-link').forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+                document.querySelectorAll('.crop-section').forEach(s => s.classList.add('d-none'));
+                document.getElementById(this.getAttribute('data-crop')).classList.remove('d-none');
+            });
+        });
+
+        // Contact submit
+        function handleSubmit() {
+            var name = document.getElementById('fname').value.trim();
+            var email = document.getElementById('email').value.trim();
+            var msg = document.getElementById('message').value.trim();
+            if (!name || !email || !msg) { alert('Please fill in Name, Email, and Message.'); return; }
+            document.getElementById('successMsg').style.display = 'block';
+            ['fname', 'email', 'topic', 'message'].forEach(id => document.getElementById(id).value = '');
+            document.getElementById('expertise').value = '';
+        }
+    </script>
+</body>
+
+</html>

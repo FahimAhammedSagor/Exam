@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple E-Commerce</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-..." crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">ShopEase</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1">
+        <section id="home" class="hero py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h1 class="display-5 fw-bold">Welcome to ShopEase</h1>
+                        <p class="lead">
+                            A clean and simple e-commerce website sample with product cards,
+                            responsive layout, and easy checkout details.
+                        </p>
+                        <a href="#products" class="btn btn-primary btn-lg">Browse Products</a>
+                    </div>
+                    <div class="col-lg-6 mt-4 mt-lg-0">
+                        <img src="hero-image.svg" alt="ShopEase" class="img-fluid rounded shadow-sm" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="py-5">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                        <h2>Featured Products</h2>
+                        <p class="text-muted">
+                            Choose from quality items at affordable prices.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card product-card h-100 shadow-sm">
+                            <img src="https://via.placeholder.com/600x400?text=Smartphone" class="card-img-top"
+                                alt="Smartphone" />
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Smartphone</h5>
+                                <p class="card-text">
+                                    Sleek design, powerful performance, long battery life.
+                                </p>
+                                <div class="mt-auto">
+                                    <p class="h5 text-primary">$399</p>
+                                    <a href="#contact" class="btn btn-outline-primary w-100">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card product-card h-100 shadow-sm">
+                            <img src="https://via.placeholder.com/600x400?text=Headphones" class="card-img-top"
+                                alt="Headphones" />
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Wireless Headphones</h5>
+                                <p class="card-text">
+                                    Comfortable copy, clear audio and noise isolation.
+                                </p>
+                                <div class="mt-auto">
+                                    <p class="h5 text-primary">$129</p>
+                                    <a href="#contact" class="btn btn-outline-primary w-100">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card product-card h-100 shadow-sm">
+                            <img src="https://via.placeholder.com/600x400?text=Laptop" class="card-img-top"
+                                alt="Laptop" />
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Laptop</h5>
+                                <p class="card-text">
+                                    Fast processor, lightweight body, ideal for work and study.
+                                </p>
+                                <div class="mt-auto">
+                                    <p class="h5 text-primary">$799</p>
+                                    <a href="#contact" class="btn btn-outline-primary w-100">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-5 bg-light">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h2>About ShopEase</h2>
+                        <p>
+                            ShopEase is a simple example e-commerce website built with
+                            Bootstrap. It demonstrates a clean product layout, responsive
+                            design, and a user-friendly interface.
+                        </p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2">
+                                <strong>Easy navigation</strong> for customers
+                            </li>
+                            <li class="mb-2">
+                                <strong>Product showcase</strong> with pricing
+                            </li>
+                            <li class="mb-2">
+                                <strong>Responsive layout</strong> for mobile and desktop
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6">
+                        <img src="https://via.placeholder.com/600x400?text=Online+Store" alt="Online Store"
+                            class="img-fluid rounded shadow-sm" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="card shadow-sm">
+                            <div class="card-body">
+                                <h3>Contact Us</h3>
+                                <p class="text-muted">
+                                    Send your order request or ask for assistance via email.
+                                </p>
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label">Name</label>
+                                        <input type="text" class="form-control" id="name"
+                                            placeholder="Enter your name" />
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="email"
+                                            placeholder="you@example.com" />
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="message" class="form-label">Message</label>
+                                        <textarea class="form-control" id="message" rows="4"
+                                            placeholder="Write your order details or question..."></textarea>
+                                    </div>
+                                    <button type="button" class="btn btn-primary">
+                                        Send Message
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4">
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 ShopEase. All rights reserved.</p>
+            <p class="mb-0">
+                Current date and time: <span id="footerDateTime"></span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-..."
+        crossorigin="anonymous"></script>
+    <script>
+        function updateFooterDateTime() {
+            const now = new Date();
+            const options = {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric",
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit",
+                hour12: false,
+            };
+            document.getElementById("footerDateTime").textContent =
+                now.toLocaleString("en-US", options);
+        }
+        updateFooterDateTime();
+        setInterval(updateFooterDateTime, 1000);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Bella — Fine Dining Restaurant</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar text-white py-2">
+        <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="d-flex gap-3">
+                <span><i class="bi bi-envelope me-1"></i>contact@labella.com</span>
+                <span><i class="bi bi-telephone me-1"></i>+1 (800) 123-4567</span>
+                <span><i class="bi bi-clock me-1"></i><span id="datetime">Loading...</span></span>
+            </div>
+            <div class="d-flex gap-2">
+                <a href="reservation.html" class="btn btn-outline-light btn-sm"><i
+                        class="bi bi-calendar-check me-1"></i>Reservation</a>
+                <a href="login.html" class="btn btn-outline-light btn-sm"><i class="bi bi-person me-1"></i>Login</a>
+                <a href="signup.html" class="btn btn-warning btn-sm text-dark fw-semibold"><i
+                        class="bi bi-person-plus me-1"></i>Register</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold fs-4" href="index.html">
+                <i class="bi bi-egg-fried text-warning me-2"></i>La Bella
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item"><a class="nav-link active px-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="reservation.html">Reservation</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="signup.html">Register</a></li>
+                </ul>
+                <a href="#" class="btn btn-warning text-dark fw-bold position-relative">
+                    <i class="bi bi-cart3 me-1"></i>Cart
+                    <span id="cart-badge"
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BANNER CAROUSEL -->
+    <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&q=80"
+                    class="d-block w-100 banner-img" alt="Fine Dining" />
+                <div class="carousel-caption-custom text-white">
+                    <h1 class="display-4 fw-bold">Experience Fine Dining</h1>
+                    <p class="lead">Crafted with passion, served with love</p>
+                    <a href="reservation.html" class="btn btn-warning btn-lg text-dark fw-bold me-2">Book a Table</a>
+                    <a href="menu.html" class="btn btn-outline-light btn-lg">View Menu</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=80"
+                    class="d-block w-100 banner-img" alt="Food" />
+                <div class="carousel-caption-custom text-white">
+                    <h1 class="display-4 fw-bold">Authentic Flavors</h1>
+                    <p class="lead">Farm fresh ingredients, chef crafted recipes</p>
+                    <a href="reservation.html" class="btn btn-warning btn-lg text-dark fw-bold me-2">Book a Table</a>
+                    <a href="menu.html" class="btn btn-outline-light btn-lg">View Menu</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1400&q=80"
+                    class="d-block w-100 banner-img" alt="Chef" />
+                <div class="carousel-caption-custom text-white">
+                    <h1 class="display-4 fw-bold">Premium Cuisine</h1>
+                    <p class="lead">Every dish tells a story</p>
+                    <a href="reservation.html" class="btn btn-warning btn-lg text-dark fw-bold me-2">Book a Table</a>
+                    <a href="menu.html" class="btn btn-outline-light btn-lg">View Menu</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- SPECIAL DISHES -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold text-danger section-title mb-5">Special Dishes</h2>
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80"
+                            class="card-img-top dish-card-img" alt="Pizza" />
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title fw-bold">Truffle Margherita Pizza</h6>
+                            <p class="card-text text-secondary small flex-grow-1">Classic Margherita topped with shaved
+                                truffle and fresh basil on crispy thin crust.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="fw-bold text-danger fs-5">$18.99</span>
+                                <button class="btn btn-danger btn-sm"
+                                    onclick="addToCart('Truffle Margherita Pizza')">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80"
+                            class="card-img-top dish-card-img" alt="Pancakes" />
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title fw-bold">Buttermilk Pancakes</h6>
+                            <p class="card-text text-secondary small flex-grow-1">Fluffy stacked pancakes with fresh
+                                berries, maple syrup and whipped butter.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="fw-bold text-danger fs-5">$12.50</span>
+                                <button class="btn btn-danger btn-sm" onclick="addToCart('Buttermilk Pancakes')">Order
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&q=80"
+                            class="card-img-top dish-card-img" alt="Salad" />
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title fw-bold">Garden Fresh Salad</h6>
+                            <p class="card-text text-secondary small flex-grow-1">Seasonal greens, cherry tomatoes,
+                                feta, olives with lemon-herb vinaigrette.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="fw-bold text-danger fs-5">$9.99</span>
+                                <button class="btn btn-danger btn-sm" onclick="addToCart('Garden Fresh Salad')">Order
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80"
+                            class="card-img-top dish-card-img" alt="Steak" />
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title fw-bold">Grilled Ribeye Steak</h6>
+                            <p class="card-text text-secondary small flex-grow-1">12oz prime ribeye, grilled to
+                                perfection with herb butter and roasted vegetables.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-2">
+                                <span class="fw-bold text-danger fs-5">$34.99</span>
+                                <button class="btn btn-danger btn-sm" onclick="addToCart('Grilled Ribeye Steak')">Order
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CHEF'S RECOMMENDATION -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold text-danger section-title mb-5">Chef's Recommendations</h2>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&q=80"
+                        class="img-fluid rounded shadow chef-img w-100" alt="Chef Special" />
+                    <div class="mt-3 text-center">
+                        <h6 class="fw-bold">Lobster Thermidor</h6>
+                        <p class="text-secondary small mb-1">Chef Marco's signature dish</p>
+                        <span class="fw-bold text-danger">$52.00</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=80"
+                        class="img-fluid rounded shadow chef-img w-100" alt="Chef Special 2" />
+                    <div class="mt-3 text-center">
+                        <h6 class="fw-bold">Saffron Risotto</h6>
+                        <p class="text-secondary small mb-1">Chef Sofia's masterpiece</p>
+                        <span class="fw-bold text-danger">$28.00</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500&q=80"
+                        class="img-fluid rounded shadow chef-img w-100" alt="Chef Special 3" />
+                    <div class="mt-3 text-center">
+                        <h6 class="fw-bold">Duck Confit</h6>
+                        <p class="text-secondary small mb-1">Chef Luca's specialty</p>
+                        <span class="fw-bold text-danger">$38.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMER TESTIMONIALS -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center fw-bold text-warning section-title mb-5" style="--bs-heading-color:#fff;">What Our
+                Guests Say</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card bg-secondary bg-opacity-25 border-0 h-100 p-4">
+                        <div class="stars fs-5 mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="mb-3">"Absolutely incredible experience! The Lobster Thermidor was the best I have
+                            ever had. Ambience, service and food — everything was perfect. Will definitely be back!"</p>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="rounded-circle bg-warning text-dark d-flex align-items-center justify-content-center fw-bold"
+                                style="width:44px;height:44px;">JD</div>
+                            <div>
+                                <div class="fw-semibold">James Davidson</div>
+                                <div class="small text-white-50">Food Critic, NYC</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card bg-secondary bg-opacity-25 border-0 h-100 p-4">
+                        <div class="stars fs-5 mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                class="bi bi-star-half"></i>
+                        </div>
+                        <p class="mb-3">"La Bella exceeded every expectation. The Saffron Risotto was creamy, aromatic
+                            and perfectly seasoned. The staff made us feel like royalty the entire evening!"</p>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="rounded-circle bg-warning text-dark d-flex align-items-center justify-content-center fw-bold"
+                                style="width:44px;height:44px;">SM</div>
+                            <div>
+                                <div class="fw-semibold">Sarah Mitchell</div>
+                                <div class="small text-white-50">Travel Blogger</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="py-5 bg-danger text-white">
+        <div class="container text-center">
+            <h3 class="fw-bold mb-2">Subscribe to Our Newsletter</h3>
+            <p class="mb-4 opacity-75">Get exclusive offers, seasonal menus and event updates straight to your inbox.
+            </p>
+            <form class="row g-2 justify-content-center" onsubmit="subscribeNewsletter(event)">
+                <div class="col-md-5">
+                    <input type="email" id="newsletter-email" class="form-control form-control-lg"
+                        placeholder="Enter your email address" />
+                </div>
+                <div class="col-auto">
+                    <button type="submit" class="btn btn-warning btn-lg text-dark fw-bold px-4">Subscribe</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- BIG FOOTER -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-warning mb-3"><i class="bi bi-egg-fried me-2"></i>La Bella</h5>
+                    <p class="text-white-50 small">Fine dining at its finest. We bring you the best culinary experience
+                        with premium ingredients and world-class chefs.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white-50 fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white-50 fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white-50 fs-5"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-semibold text-white mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-1"><a href="index.html" class="text-white-50 text-decoration-none small">Home</a>
+                        </li>
+                        <li class="mb-1"><a href="menu.html" class="text-white-50 text-decoration-none small">Menu</a>
+                        </li>
+                        <li class="mb-1"><a href="reservation.html"
+                                class="text-white-50 text-decoration-none small">Reservation</a></li>
+                        <li class="mb-1"><a href="#" class="text-white-50 text-decoration-none small">About Us</a></li>
+                        <li class="mb-1"><a href="#" class="text-white-50 text-decoration-none small">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-semibold text-white mb-3">Opening Hours</h6>
+                    <ul class="list-unstyled small text-white-50">
+                        <li class="mb-1 d-flex justify-content-between"><span>Mon – Fri</span><span>11:00 – 22:00</span>
+                        </li>
+                        <li class="mb-1 d-flex justify-content-between"><span>Saturday</span><span>10:00 – 23:00</span>
+                        </li>
+                        <li class="mb-1 d-flex justify-content-between"><span>Sunday</span><span>12:00 – 21:00</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-semibold text-white mb-3">Contact Info</h6>
+                    <ul class="list-unstyled small text-white-50">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>123 Gourmet Street, New York, NY 10001</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (800) 123-4567</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>contact@labella.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FOOTER COPYRIGHT -->
+    <div class="bg-black text-white-50 text-center py-2 small">
+        &copy; 2025 La Bella Restaurant. All Rights Reserved.
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

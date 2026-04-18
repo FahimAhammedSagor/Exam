@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reservation — La Bella Restaurant</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar text-white py-2">
+  <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div class="d-flex gap-3">
+      <span><i class="bi bi-envelope me-1"></i>contact@labella.com</span>
+      <span><i class="bi bi-telephone me-1"></i>+1 (800) 123-4567</span>
+      <span><i class="bi bi-clock me-1"></i><span id="datetime">Loading...</span></span>
+    </div>
+    <div class="d-flex gap-2">
+      <a href="login.html" class="btn btn-outline-light btn-sm">Login</a>
+      <a href="signup.html" class="btn btn-warning btn-sm text-dark fw-semibold">Register</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold fs-4" href="index.html"><i class="bi bi-egg-fried text-warning me-2"></i>La Bella</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link active px-3" href="reservation.html">Reservation</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#">Contact</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="signup.html">Register</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="bg-light border-bottom py-3">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html" class="text-danger text-decoration-none">Home</a></li>
+        <li class="breadcrumb-item active">Reservation</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- RESERVATION FORM -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <div class="card shadow border-0">
+          <div class="card-header bg-danger text-white py-3">
+            <h4 class="mb-0 fw-bold text-center"><i class="bi bi-calendar-check me-2"></i>Book a Table</h4>
+          </div>
+          <div class="card-body p-4">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Full Name <span class="text-danger">*</span></label>
+                <input type="text" id="res-name" class="form-control" placeholder="Your full name"/>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Email Address <span class="text-danger">*</span></label>
+                <input type="email" id="res-email" class="form-control" placeholder="you@email.com"/>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Phone Number</label>
+                <input type="tel" class="form-control" placeholder="+1 (___) ___-____"/>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Number of Guests <span class="text-danger">*</span></label>
+                <select id="res-guests" class="form-select">
+                  <option value="">Select guests</option>
+                  <option value="1">1 Person</option>
+                  <option value="2">2 People</option>
+                  <option value="3">3 People</option>
+                  <option value="4">4 People</option>
+                  <option value="5">5 People</option>
+                  <option value="6+">6+ People</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Date <span class="text-danger">*</span></label>
+                <input type="date" id="res-date" class="form-control"/>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label fw-semibold">Time <span class="text-danger">*</span></label>
+                <select id="res-time" class="form-select">
+                  <option value="">Select time</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>01:00 PM</option>
+                  <option>02:00 PM</option>
+                  <option>06:00 PM</option>
+                  <option>07:00 PM</option>
+                  <option>08:00 PM</option>
+                  <option>09:00 PM</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label fw-semibold">Special Request</label>
+                <textarea class="form-control" rows="3" placeholder="Dietary restrictions, occasion, seating preference..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="button" class="btn btn-danger w-100 py-2 fw-bold" onclick="submitReservation()">
+                  <i class="bi bi-check-circle me-2"></i>Confirm Reservation
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONFIRMATION MODAL -->
+<div class="modal fade" id="confirmModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title"><i class="bi bi-check-circle me-2"></i>Reservation Confirmed!</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <p class="text-success fw-semibold">Thank you! Your table has been reserved.</p>
+        <table class="table table-sm table-bordered">
+          <tr><td class="fw-semibold">Name</td><td id="confirm-name"></td></tr>
+          <tr><td class="fw-semibold">Email</td><td id="confirm-email"></td></tr>
+          <tr><td class="fw-semibold">Guests</td><td id="confirm-guests"></td></tr>
+          <tr><td class="fw-semibold">Date</td><td id="confirm-date"></td></tr>
+          <tr><td class="fw-semibold">Time</td><td id="confirm-time"></td></tr>
+        </table>
+        <p class="small text-secondary mb-0">A confirmation email will be sent shortly. For changes, call us at +1 (800) 123-4567.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-success" data-bs-dismiss="modal">Done</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bg-dark text-white-50 text-center py-3 small">
+  &copy; 2025 La Bella Restaurant. All Rights Reserved.
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu — La Bella Restaurant</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar text-white py-2">
+  <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div class="d-flex gap-3">
+      <span><i class="bi bi-envelope me-1"></i>contact@labella.com</span>
+      <span><i class="bi bi-telephone me-1"></i>+1 (800) 123-4567</span>
+      <span><i class="bi bi-clock me-1"></i><span id="datetime">Loading...</span></span>
+    </div>
+    <div class="d-flex gap-2">
+      <a href="reservation.html" class="btn btn-outline-light btn-sm">Reservation</a>
+      <a href="login.html" class="btn btn-outline-light btn-sm">Login</a>
+      <a href="signup.html" class="btn btn-warning btn-sm text-dark fw-semibold">Register</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold fs-4" href="index.html"><i class="bi bi-egg-fried text-warning me-2"></i>La Bella</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active px-3" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="reservation.html">Reservation</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#">Contact</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="signup.html">Register</a></li>
+      </ul>
+      <a href="#" class="btn btn-warning text-dark fw-bold position-relative">
+        <i class="bi bi-cart3 me-1"></i>Cart
+        <span id="cart-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="bg-light border-bottom py-3">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html" class="text-danger text-decoration-none">Home</a></li>
+        <li class="breadcrumb-item active">Menu</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- MENU CONTENT -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold text-danger section-title mb-5">Our Menu</h2>
+    <div class="row g-4">
+
+      <!-- LEFT: Accordion Categories -->
+      <div class="col-lg-3">
+        <h6 class="fw-bold text-danger border-bottom border-danger pb-2 mb-3">Food Categories</h6>
+        <div class="accordion" id="categoryAccordion">
+          <div class="accordion-item border-danger">
+            <h2 class="accordion-header">
+              <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#cat1">
+                <i class="bi bi-cup-straw me-2"></i>Starters
+              </button>
+            </h2>
+            <div id="cat1" class="accordion-collapse collapse show" data-bs-parent="#categoryAccordion">
+              <div class="accordion-body small">
+                <ul class="list-unstyled mb-0">
+                  <li class="py-1 border-bottom"><a href="#" class="text-dark text-decoration-none">Soup & Salads</a></li>
+                  <li class="py-1 border-bottom"><a href="#" class="text-dark text-decoration-none">Bruschetta</a></li>
+                  <li class="py-1"><a href="#" class="text-dark text-decoration-none">Antipasto</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#cat2">
+                <i class="bi bi-basket me-2"></i>Main Course
+              </button>
+            </h2>
+            <div id="cat2" class="accordion-collapse collapse" data-bs-parent="#categoryAccordion">
+              <div class="accordion-body small">
+                <ul class="list-unstyled mb-0">
+                  <li class="py-1 border-bottom"><a href="#" class="text-dark text-decoration-none">Pasta & Risotto</a></li>
+                  <li class="py-1 border-bottom"><a href="#" class="text-dark text-decoration-none">Grills & Steaks</a></li>
+                  <li class="py-1"><a href="#" class="text-dark text-decoration-none">Seafood</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#cat3">
+                <i class="bi bi-cake me-2"></i>Desserts
+              </button>
+            </h2>
+            <div id="cat3" class="accordion-collapse collapse" data-bs-parent="#categoryAccordion">
+              <div class="accordion-body small">
+                <ul class="list-unstyled mb-0">
+                  <li class="py-1 border-bottom"><a href="#" class="text-dark text-decoration-none">Cakes & Pastries</a></li>
+                  <li class="py-1 border-bottom"><a href="#" class="text-dark text-decoration-none">Ice Cream</a></li>
+                  <li class="py-1"><a href="#" class="text-dark text-decoration-none">Gelato</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#cat4">
+                <i class="bi bi-cup me-2"></i>Drinks
+              </button>
+            </h2>
+            <div id="cat4" class="accordion-collapse collapse" data-bs-parent="#categoryAccordion">
+              <div class="accordion-body small">
+                <ul class="list-unstyled mb-0">
+                  <li class="py-1 border-bottom"><a href="#" class="text-dark text-decoration-none">Cocktails</a></li>
+                  <li class="py-1 border-bottom"><a href="#" class="text-dark text-decoration-none">Wines</a></li>
+                  <li class="py-1"><a href="#" class="text-dark text-decoration-none">Soft Drinks</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Menu Items -->
+      <div class="col-lg-9">
+        <div class="row g-3" id="menuItems">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <a href="dish-detail.html"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&q=80" class="card-img-top menu-card-img" alt="Salad"/></a>
+              <div class="card-body d-flex flex-column">
+                <h6 class="fw-bold">Garden Salad</h6>
+                <p class="text-secondary small flex-grow-1">Fresh greens with cherry tomatoes, cucumbers and vinaigrette dressing.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-danger">$9.99</span>
+                  <button class="btn btn-danger btn-sm" onclick="addToCart('Garden Salad')">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <a href="dish-detail.html"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" class="card-img-top menu-card-img" alt="Pizza"/></a>
+              <div class="card-body d-flex flex-column">
+                <h6 class="fw-bold">Margherita Pizza</h6>
+                <p class="text-secondary small flex-grow-1">Classic Italian pizza with fresh mozzarella, tomato sauce, and basil.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-danger">$16.99</span>
+                  <button class="btn btn-danger btn-sm" onclick="addToCart('Margherita Pizza')">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <a href="dish-detail.html"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80" class="card-img-top menu-card-img" alt="Steak"/></a>
+              <div class="card-body d-flex flex-column">
+                <h6 class="fw-bold">Ribeye Steak</h6>
+                <p class="text-secondary small flex-grow-1">12oz prime cut grilled to perfection with herb butter and vegetables.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-danger">$34.99</span>
+                  <button class="btn btn-danger btn-sm" onclick="addToCart('Ribeye Steak')">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <a href="dish-detail.html"><img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80" class="card-img-top menu-card-img" alt="Pancakes"/></a>
+              <div class="card-body d-flex flex-column">
+                <h6 class="fw-bold">Buttermilk Pancakes</h6>
+                <p class="text-secondary small flex-grow-1">Fluffy golden pancakes with berries and maple syrup.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-danger">$12.50</span>
+                  <button class="btn btn-danger btn-sm" onclick="addToCart('Buttermilk Pancakes')">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <a href="dish-detail.html"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80" class="card-img-top menu-card-img" alt="Bowl"/></a>
+              <div class="card-body d-flex flex-column">
+                <h6 class="fw-bold">Grain Bowl</h6>
+                <p class="text-secondary small flex-grow-1">Quinoa, roasted veggies, avocado, tahini and herb garnish.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-danger">$14.00</span>
+                  <button class="btn btn-danger btn-sm" onclick="addToCart('Grain Bowl')">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+              <a href="dish-detail.html"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&q=80" class="card-img-top menu-card-img" alt="Seafood"/></a>
+              <div class="card-body d-flex flex-column">
+                <h6 class="fw-bold">Grilled Salmon</h6>
+                <p class="text-secondary small flex-grow-1">Atlantic salmon fillet with lemon butter sauce and asparagus.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold text-danger">$26.00</span>
+                  <button class="btn btn-danger btn-sm" onclick="addToCart('Grilled Salmon')">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <nav class="mt-4">
+          <ul class="pagination justify-content-center">
+            <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+            <li class="page-item active"><a class="page-link bg-danger border-danger" href="#">1</a></li>
+            <li class="page-item"><a class="page-link text-danger" href="#">2</a></li>
+            <li class="page-item"><a class="page-link text-danger" href="#">3</a></li>
+            <li class="page-item"><a class="page-link text-danger" href="#">Next</a></li>
+          </ul>
+        </nav>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER COPYRIGHT -->
+<div class="bg-dark text-white-50 text-center py-3 small">
+  &copy; 2025 La Bella Restaurant. All Rights Reserved.
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

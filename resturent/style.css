@@ -1,0 +1,118 @@
+/* Minimal custom CSS - Bootstrap handles the rest */
+:root {
+    --primary: #b71c1c;
+    --primary-dark: #7f0000;
+    --gold: #f9a825;
+}
+
+/* Image heights */
+.banner-img {
+    height: 520px;
+    object-fit: cover;
+}
+
+.dish-card-img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.chef-img {
+    height: 240px;
+    object-fit: cover;
+}
+
+.menu-card-img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.dish-detail-img {
+    height: 420px;
+    object-fit: cover;
+}
+
+.related-img {
+    height: 160px;
+    object-fit: cover;
+}
+
+/* Navbar hover */
+.navbar-nav .nav-link:hover {
+    color: var(--gold) !important;
+}
+
+/* Active nav red underline */
+.navbar-nav .nav-link.active {
+    color: var(--gold) !important;
+    border-bottom: 2px solid var(--gold);
+}
+
+/* Red theme btn override */
+.btn-danger {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-danger:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.text-danger {
+    color: var(--primary) !important;
+}
+
+.bg-danger {
+    background-color: var(--primary) !important;
+}
+
+.border-danger {
+    border-color: var(--primary) !important;
+}
+
+/* Top header bar */
+.top-bar {
+    background-color: var(--primary);
+    font-size: 0.82rem;
+}
+
+/* Star rating */
+.stars {
+    color: var(--gold);
+}
+
+/* Carousel caption */
+.carousel-caption-custom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+    padding: 40px 40px 30px;
+}
+
+/* Section title underline */
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--primary);
+    margin: 8px auto 0;
+}
+
+/* Accordion custom */
+.accordion-button:not(.collapsed) {
+    background-color: var(--primary);
+    color: #fff;
+}
+
+.accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
+
+/* Quantity input */
+.qty-input {
+    width: 60px;
+    text-align: center;
+}

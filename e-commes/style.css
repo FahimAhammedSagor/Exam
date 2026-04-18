@@ -1,0 +1,35 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.product-card img {
+  object-fit: cover;
+  height: 220px;
+}
+
+.hero {
+  background-color: #f8f9fa;
+}
+
+footer {
+  background-color: #212529;
+  color: #fff;
+}
+
+footer p {
+  margin-bottom: 0;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  transition: transform 0.2s ease;
+}
+
+@media (max-width: 768px) {
+  .product-card img {
+    height: 200px;
+  }
+}

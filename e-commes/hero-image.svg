@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="24" fill="url(#grad)" />
+  <g transform="translate(40, 260)">
+    <rect x="0" y="0" width="520" height="110" rx="18" fill="#ffffff" opacity="0.15" />
+    <text x="20" y="40" font-family="Segoe UI, sans-serif" font-size="48" fill="#ffffff" font-weight="700">ShopEase</text>
+    <text x="20" y="82" font-family="Segoe UI, sans-serif" font-size="22" fill="#eff6ff">Simple online store for modern shopping.</text>
+  </g>
+</svg>

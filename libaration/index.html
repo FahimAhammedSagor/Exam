@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bangladesh Liberation War 1971</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <style>
+        :root {
+            --green: #006A4E;
+            --red: #F42A41;
+        }
+
+        .bg-bd-green {
+            background-color: var(--green) !important;
+        }
+
+        .bg-bd-red {
+            background-color: var(--red) !important;
+        }
+
+        .text-bd-green {
+            color: var(--green) !important;
+        }
+
+        .text-bd-red {
+            color: var(--red) !important;
+        }
+
+        .border-bd-green {
+            border-color: var(--green) !important;
+        }
+
+        .border-top-bd-green {
+            border-top-color: var(--green) !important;
+        }
+
+        .border-left-bd-red {
+            border-left-color: var(--red) !important;
+        }
+
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+                url('https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/1200px-Flag_of_Bangladesh.svg.png') center/cover no-repeat;
+            min-height: 92vh;
+        }
+
+        .timeline-line {
+            border-left: 4px solid var(--green);
+        }
+
+        .timeline-dot::before {
+            content: '';
+            width: 14px;
+            height: 14px;
+            background: var(--red);
+            border-radius: 50%;
+            position: absolute;
+            left: -9px;
+            top: 5px;
+        }
+
+        .figure-card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 24px rgba(0, 106, 78, .18) !important;
+        }
+
+        .article-card-hover:hover {
+            transform: translateY(-4px);
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.04);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, .15);
+        }
+
+        .stat-box-hover:hover {
+            background-color: rgba(255, 255, 255, .22) !important;
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm bg-bd-green">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-5 text-white" href="#">🇧🇩 Liberation War 1971</a>
+            <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto gap-2">
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#figures">Heroes</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#timeline">Timeline</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#articles">Articles</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#stats">Statistics</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg d-flex align-items-center justify-content-center text-center text-white">
+        <div class="container py-5">
+            <span class="badge bg-bd-red rounded-pill fs-6 px-4 py-2 mb-3 d-inline-block letter-spacing-2">1971</span>
+            <h1 class="font-playfair fw-bold mb-3" style="font-size:3.5rem; text-shadow:2px 2px 8px rgba(0,0,0,.6)">
+                Bangladesh Liberation War
+            </h1>
+            <p class="mb-4 mx-auto" style="max-width:650px; font-size:1.2rem;">
+                Nine months of bloody struggle, sacrifice of millions — and the birth of a free nation.
+            </p>
+            <a href="#about" class="btn bg-bd-red text-white fw-semibold px-4 py-2">Learn More &darr;</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="py-5 bg-warning bg-opacity-10" id="about">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2
+                    class="font-playfair fw-bold text-bd-green border-bottom border-3 border-bd-red d-inline-block pb-1">
+                    What & Why — The Liberation War
+                </h2>
+                <p class="text-muted mt-2">Background and causes of independence</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <p class="lh-lg text-secondary" style="font-size:1.05rem;">
+                        The Liberation War of 1971 is the most important chapter in Bangladesh's history. The Pakistani
+                        ruling class had long imposed linguistic, cultural, and economic discrimination on Bengalis. In
+                        the 1970 elections, the Awami League won an absolute majority, yet the Pakistani government
+                        refused to transfer power.
+                    </p>
+                    <p class="lh-lg text-secondary" style="font-size:1.05rem;">
+                        On the night of 25 March 1971, the Pakistani army launched a brutal genocide against unarmed
+                        Bengalis. That very night, Bangabandhu Sheikh Mujibur Rahman formally declared the independence
+                        of Bangladesh. Nine months of liberation war followed — and on 16 December 1971, the Pakistani
+                        forces surrendered to the joint Mukti Bahini and Indian Allied Forces, giving birth to the
+                        independent state of Bangladesh.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KEY FIGURES -->
+    <section class="py-5 bg-white" id="figures">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2
+                    class="font-playfair fw-bold text-bd-green border-bottom border-3 border-bd-red d-inline-block pb-1">
+                    Heroes of the Liberation War
+                </h2>
+                <p class="text-muted mt-2">Those whose sacrifice gave us freedom</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div
+                        class="card h-100 text-center p-2 border-0 border-top border-4 border-top-bd-green shadow rounded-3 transition figure-card-hover">
+                        <img src="" alt="Sheikh Mujib"
+                            class="rounded-circle border border-3 border-bd-green mx-auto mt-3"
+                            style="width:90px;height:90px;object-fit:cover;" />
+                        <div class="card-body">
+                            <h6 class="fw-bold text-bd-green fs-6">Sheikh Mujibur Rahman</h6>
+                            <p class="text-muted small">Bangabandhu and architect of independent Bangladesh. His March
+                                7th speech was the soul of the liberation war.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div
+                        class="card h-100 text-center p-2 border-0 border-top border-4 border-top-bd-green shadow rounded-3 figure-card-hover">
+                        <img src="" alt="General Osmani"
+                            class="rounded-circle border border-3 border-bd-green mx-auto mt-3"
+                            style="width:90px;height:90px;object-fit:cover;" />
+                        <div class="card-body">
+                            <h6 class="fw-bold text-bd-green fs-6">General M. A. G. Osmani</h6>
+                            <p class="text-muted small">Supreme Commander of Mukti Bahini. Under his leadership, freedom
+                                fighters were organized and the war was conducted.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div
+                        class="card h-100 text-center p-2 border-0 border-top border-4 border-top-bd-green shadow rounded-3 figure-card-hover">
+                        <img src="" alt="Ziaur Rahman"
+                            class="rounded-circle border border-3 border-bd-green mx-auto mt-3"
+                            style="width:90px;height:90px;object-fit:cover;" />
+                        <div class="card-body">
+                            <h6 class="fw-bold text-bd-green fs-6">Ziaur Rahman</h6>
+                            <p class="text-muted small">Read the declaration of independence on radio on 27 March 1971.
+                                Recipient of Bir Uttam, the second highest military honor.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div
+                        class="card h-100 text-center p-2 border-0 border-top border-4 border-top-bd-green shadow rounded-3 figure-card-hover">
+                        <img src="" alt="Matiur Rahman"
+                            class="rounded-circle border border-3 border-bd-green mx-auto mt-3"
+                            style="width:90px;height:90px;object-fit:cover;" />
+                        <div class="card-body">
+                            <h6 class="fw-bold text-bd-green fs-6">Bir Shrestha Matiur Rahman</h6>
+                            <p class="text-muted small">One of the 7 heroes awarded Bir Shrestha — the highest state
+                                honor. Showed immense bravery on the battlefield.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <!-- TIMELINE -->
+    <section class="py-5" style="background-color:#e8f5f0;" id="timeline">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2
+                    class="font-playfair fw-bold text-bd-green border-bottom border-3 border-bd-red d-inline-block pb-1">
+                    Historical Timeline
+                </h2>
+                <p class="text-muted mt-2">Key moments of the Liberation War</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 border-0 border-top border-4 shadow-sm rounded-3 p-3"
+                        style="border-top-color: #006A4E !important; transition: transform .2s, box-shadow .2s;"
+                        onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 12px 28px rgba(0,0,0,.12)'"
+                        onmouseout="this.style.transform='';this.style.boxShadow=''">
+                        <span class="badge rounded-pill px-3 py-2 mb-3 d-inline-block"
+                            style="background:#006A4E; font-size:.8rem;">7 March 1971</span>
+
+                        <h6 class="fw-bold text-bd-green mb-2">Bangabandhu's Historic Speech</h6>
+                        <p class="text-muted small mb-0">At the Racecourse Ground, Sheikh Mujibur Rahman delivered his
+                            landmark speech — "This struggle is for our liberation, this struggle is for our
+                            independence."</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 border-0 border-top border-4 shadow-sm rounded-3 p-3"
+                        style="border-top-color: #F42A41 !important; transition: transform .2s, box-shadow .2s;"
+                        onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 12px 28px rgba(0,0,0,.12)'"
+                        onmouseout="this.style.transform='';this.style.boxShadow=''">
+                        <span class="badge rounded-pill px-3 py-2 mb-3 d-inline-block"
+                            style="background:#c0392b; font-size:.8rem;">25 March 1971</span>
+
+                        <h6 class="fw-bold text-bd-green mb-2">Operation Searchlight — Night of Genocide</h6>
+                        <p class="text-muted small mb-0">The Pakistani army launched a brutal crackdown on unarmed
+                            Bengalis across Dhaka and the rest of Bangladesh.</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 border-0 border-top border-4 shadow-sm rounded-3 p-3"
+                        style="border-top-color: #006A4E !important; transition: transform .2s, box-shadow .2s;"
+                        onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 12px 28px rgba(0,0,0,.12)'"
+                        onmouseout="this.style.transform='';this.style.boxShadow=''">
+                        <span class="badge rounded-pill px-3 py-2 mb-3 d-inline-block"
+                            style="background:#006A4E; font-size:.8rem;">26 March 1971</span>
+
+                        <h6 class="fw-bold text-bd-green mb-2">Declaration of Independence</h6>
+                        <p class="text-muted small mb-0">Bangabandhu Sheikh Mujibur Rahman formally declared the
+                            independence of Bangladesh.</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 border-0 border-top border-4 shadow-sm rounded-3 p-3"
+                        style="border-top-color: #006A4E !important; transition: transform .2s, box-shadow .2s;"
+                        onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 12px 28px rgba(0,0,0,.12)'"
+                        onmouseout="this.style.transform='';this.style.boxShadow=''">
+                        <span class="badge rounded-pill px-3 py-2 mb-3 d-inline-block"
+                            style="background:#006A4E; font-size:.8rem;">April – November 1971</span>
+
+                        <h6 class="fw-bold text-bd-green mb-2">Mukti Bahini Resistance</h6>
+                        <p class="text-muted small mb-0">Freedom fighters, divided into 11 sectors, conducted guerrilla
+                            warfare across the country.</p>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 border-0 border-top border-4 shadow-sm rounded-3 p-3"
+                        style="border-top-color: #d4860a !important; background: linear-gradient(135deg, #fff 60%, rgba(245,166,35,.08)); transition: transform .2s, box-shadow .2s;"
+                        onmouseover="this.style.transform='translateY(-6px)';this.style.boxShadow='0 12px 28px rgba(0,0,0,.12)'"
+                        onmouseout="this.style.transform='';this.style.boxShadow=''">
+                        <span class="badge rounded-pill px-3 py-2 mb-3 d-inline-block"
+                            style="background:#d4860a; font-size:.8rem;">16 December 1971</span>
+
+                        <h6 class="fw-bold mb-2" style="color:#d4860a;">Victory Day — Final Independence</h6>
+                        <p class="text-muted small mb-0">The Pakistani army, with 93,000 troops, surrendered at Dhaka's
+                            Racecourse Ground. The independent nation of Bangladesh was born.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- GALLERY -->
+    <section class="py-5 bg-white" id="gallery">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2
+                    class="font-playfair fw-bold text-bd-green border-bottom border-3 border-bd-red d-inline-block pb-1">
+                    Historical Gallery
+                </h2>
+                <p class="text-muted mt-2">Memorable moments of the Liberation War</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4 col-sm-6">
+                    <img src="" alt="Flag of Bangladesh"
+                        class="w-100 rounded-3 border border-3 border-bd-green gallery-img"
+                        style="height:220px;object-fit:cover;transition:.2s;" />
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <img src="" alt="Mukti Bahini" class="w-100 rounded-3 border border-3 border-bd-green gallery-img"
+                        style="height:220px;object-fit:cover;transition:.2s;" />
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <img src="" alt="Surrender 1971" class="w-100 rounded-3 border border-3 border-bd-green gallery-img"
+                        style="height:220px;object-fit:cover;transition:.2s;" />
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <img src="" alt="Refugees 1971" class="w-100 rounded-3 border border-3 border-bd-green gallery-img"
+                        style="height:220px;object-fit:cover;transition:.2s;" />
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <img src="" alt="National Martyrs Memorial"
+                        class="w-100 rounded-3 border border-3 border-bd-green gallery-img"
+                        style="height:220px;object-fit:cover;transition:.2s;" />
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <img src="" alt="March 7 Speech" class="w-100 rounded-3 border border-3 border-bd-green gallery-img"
+                        style="height:220px;object-fit:cover;transition:.2s;" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARTICLES -->
+    <section class="py-5 bg-warning bg-opacity-10" id="articles">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2
+                    class="font-playfair fw-bold text-bd-green border-bottom border-3 border-bd-red d-inline-block pb-1">
+                    Articles & History
+                </h2>
+                <p class="text-muted mt-2">Learn more about the Liberation War</p>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card h-100 p-3 border-0 border-start border-5 border-bd-red shadow-sm rounded-3 article-card-hover"
+                        style="transition:.2s;">
+                        <div class="card-body">
+                            <span class="badge bg-danger mb-2">History</span>
+                            <h6 class="fw-bold">Causes & Background of the Liberation War</h6>
+                            <p class="text-muted small">From the Language Movement to 1971 — the long journey of the
+                                Bengali people's struggle for independence.</p>
+                            <a href="#" class="btn btn-sm bg-bd-green text-white border-0 px-3">Read More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 p-3 border-0 border-start border-5 border-bd-red shadow-sm rounded-3 article-card-hover"
+                        style="transition:.2s;">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Heroes</span>
+                            <h6 class="fw-bold">Stories of Brave Freedom Fighters</h6>
+                            <p class="text-muted small">Stories of boundless courage from the seven Bir Shrestha and
+                                countless other freedom fighters.</p>
+                            <a href="#" class="btn btn-sm bg-bd-green text-white border-0 px-3">Read More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 p-3 border-0 border-start border-5 border-bd-red shadow-sm rounded-3 article-card-hover"
+                        style="transition:.2s;">
+                        <div class="card-body">
+                            <span class="badge bg-warning text-dark mb-2">International</span>
+                            <h6 class="fw-bold">The Liberation War Through the World's Eyes</h6>
+                            <p class="text-muted small">The roles of India, the Soviet Union, the United States, and
+                                other nations in the 1971 war.</p>
+                            <a href="#" class="btn btn-sm bg-bd-green text-white border-0 px-3">Read More &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="py-5 bg-bd-green text-white" id="stats">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="font-playfair fw-bold text-white border-bottom border-3 border-warning d-inline-block pb-1">
+                    War Statistics
+                </h2>
+                <p class="text-light mt-2">Our sacrifice and struggle — in numbers</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-6 col-md-3">
+                    <div class="text-center rounded-3 p-4 border border-white border-opacity-25 stat-box-hover"
+                        style="background:rgba(255,255,255,.1);transition:.2s;">
+
+                        <h2 class="font-playfair fw-bold text-warning" style="font-size:2.4rem;">3 Million+</h2>
+                        <p class="text-success-emphasis small mb-0" style="color:#e0ffe8!important;">Martyrs</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="text-center rounded-3 p-4 border border-white border-opacity-25 stat-box-hover"
+                        style="background:rgba(255,255,255,.1);transition:.2s;">
+
+                        <h2 class="font-playfair fw-bold text-warning" style="font-size:2.4rem;">10 Million+</h2>
+                        <p class="small mb-0" style="color:#e0ffe8!important;">Refugees</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="text-center rounded-3 p-4 border border-white border-opacity-25 stat-box-hover"
+                        style="background:rgba(255,255,255,.1);transition:.2s;">
+
+                        <h2 class="font-playfair fw-bold text-warning" style="font-size:2.4rem;">9 Months</h2>
+                        <p class="small mb-0" style="color:#e0ffe8!important;">Duration of War</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class="text-center rounded-3 p-4 border border-white border-opacity-25 stat-box-hover"
+                        style="background:rgba(255,255,255,.1);transition:.2s;">
+
+                        <h2 class="font-playfair fw-bold text-warning" style="font-size:2.4rem;">93,000</h2>
+                        <p class="small mb-0" style="color:#e0ffe8!important;">Pakistani Troops Surrendered</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pt-5 pb-3" style="background:#111;color:#ccc;">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <span class="font-playfair fs-5 fw-bold" style="color:var(--green);">🇧🇩 Liberation War 1971</span>
+                    <p class="mt-3 small" style="color:#aaa;">This website is created to preserve and promote the
+                        history of Bangladesh's great Liberation War.</p>
+                    <div class="mt-3">
+                        <a href="#" class="me-3 fs-5" style="color:#aaa;"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="me-3 fs-5" style="color:#aaa;"><i class="bi bi-github"></i></a>
+                        <a href="#" class="me-3 fs-5" style="color:#aaa;"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="me-3 fs-5" style="color:#aaa;"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-2">
+                    <h6 class="text-white fw-bold text-uppercase small mb-3">Quick Links</h6>
+                    <a href="#about" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">About</a>
+                    <a href="#figures" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">Heroes</a>
+                    <a href="#timeline" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">Timeline</a>
+                    <a href="#gallery" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">Gallery</a>
+                    <a href="#stats" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">Statistics</a>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="text-white fw-bold text-uppercase small mb-3">References</h6>
+                    <a href="#" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">Liberation War
+                        Museum</a>
+                    <a href="#" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">Bangladesh National
+                        Archive</a>
+                    <a href="#" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">UNESCO World
+                        Heritage</a>
+                    <a href="#" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">Bir Shrestha
+                        Profiles</a>
+                    <a href="#" class="d-block mb-2 small text-decoration-none" style="color:#aaa;">Privacy Policy</a>
+                </div>
+
+                <div class="col-md-3">
+                    <h6 class="text-white fw-bold text-uppercase small mb-3">Contact</h6>
+                    <p class="small mb-2" style="color:#aaa;"><i
+                            class="bi bi-envelope me-2"></i>info@muktijuddho1971.com</p>
+                    <p class="small mb-2" style="color:#aaa;"><i class="bi bi-geo-alt me-2"></i>Dhaka, Bangladesh</p>
+                    <p class="small mb-2" style="color:#aaa;"><i class="bi bi-telephone me-2"></i>+880-1700-000000</p>
+                </div>
+
+            </div>
+            <hr style="border-color:#333;" class="mt-4" />
+            <div class="text-center py-3" style="background:#0a0a0a;font-size:.85rem;color:#666;">
+                <p class="mb-0">© 2024 Liberation War 1971 | Bangladesh's Proud History | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

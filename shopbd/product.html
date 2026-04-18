@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopBD - Products</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- HEADER -->
+    <div class="bg-white border-bottom py-2">
+        <div class="container d-flex align-items-center justify-content-between flex-wrap gap-3">
+            <a href="index.html" class="logo fs-4 fw-bold text-decoration-none">Shop<span>BD</span></a>
+            <div class="d-flex gap-2 flex-grow-1 mx-4">
+                <input type="text" class="form-control" placeholder="পণ্য খুঁজুন..." />
+                <button class="btn btn-danger"><i class="bi bi-search"></i></button>
+            </div>
+            <a href="#" class="btn btn-outline-danger position-relative">
+                <i class="bi bi-cart3 fs-5"></i>
+            </a>
+        </div>
+    </div>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg main-nav">
+        <div class="container">
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house me-1"></i>Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="product.html"><i class="bi bi-grid me-1"></i>Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product-details.html"><i class="bi bi-bag me-1"></i>Product Details</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html"><i class="bi bi-person-plus me-1"></i>Signup</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html"><i class="bi bi-box-arrow-in-right me-1"></i>Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- BREADCRUMB -->
+    <div class="bg-light border-bottom py-2">
+        <div class="container">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+                <li class="breadcrumb-item active">Products</li>
+            </ol>
+        </div>
+    </div>
+    <!-- PRODUCTS -->
+    <div class="container py-5">
+        <div class="row g-4">
+            <div class="col-6 col-md-4">
+                <div class="card product-card border-0 shadow-sm position-relative">
+                    <span class="badge-sale">SALE</span>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=200&fit=crop" class="card-img-top" alt="" />
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Nike Running Shoe</h6>
+                        <div class="rating-stars small">★★★★★</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="price fw-bold fs-6">৳২,৪৯৯</span>
+                            <span class="old-price small">৳৩,৫০০</span>
+                        </div>
+                        <a href="product-details.html" class="btn-cart w-100 mt-2 py-1 px-3 d-block text-center text-decoration-none"><i class="bi bi-eye me-1"></i>বিস্তারিত</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card product-card border-0 shadow-sm position-relative">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=200&fit=crop" class="card-img-top" alt="" />
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Classic Watch</h6>
+                        <div class="rating-stars small">★★★★☆</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="price fw-bold fs-6">৳৫,৯৯৯</span>
+                        </div>
+                        <button class="btn-cart w-100 mt-2 py-1 px-3"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card product-card border-0 shadow-sm position-relative">
+                    <span class="badge-sale">HOT</span>
+                    <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&h=200&fit=crop" class="card-img-top" alt="" />
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Perfume Set</h6>
+                        <div class="rating-stars small">★★★★★</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="price fw-bold fs-6">৳১,২৯৯</span>
+                            <span class="old-price small">৳১,৮০০</span>
+                        </div>
+                        <button class="btn-cart w-100 mt-2 py-1 px-3"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card product-card border-0 shadow-sm position-relative">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&h=200&fit=crop" class="card-img-top" alt="" />
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Polaroid Camera</h6>
+                        <div class="rating-stars small">★★★★☆</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="price fw-bold fs-6">৳৮,৫০০</span>
+                        </div>
+                        <button class="btn-cart w-100 mt-2 py-1 px-3"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card product-card border-0 shadow-sm position-relative">
+                    <span class="badge-sale">NEW</span>
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=200&fit=crop" class="card-img-top" alt="" />
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Wireless Headphone</h6>
+                        <div class="rating-stars small">★★★★★</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="price fw-bold fs-6">৳৪,২৯৯</span>
+                            <span class="old-price small">৳৫,০০০</span>
+                        </div>
+                        <button class="btn-cart w-100 mt-2 py-1 px-3"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card product-card border-0 shadow-sm position-relative">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=200&fit=crop" class="card-img-top" alt="" />
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Leather Backpack</h6>
+                        <div class="rating-stars small">★★★☆☆</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="price fw-bold fs-6">৳২,৮৯৯</span>
+                        </div>
+                        <button class="btn-cart w-100 mt-2 py-1 px-3"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card product-card border-0 shadow-sm position-relative">
+                    <span class="badge-sale">NEW</span>
+                    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&h=200&fit=crop" class="card-img-top" alt="" />
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Sports Sneakers</h6>
+                        <div class="rating-stars small">★★★★☆</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="price fw-bold fs-6">৳৩,১৯৯</span>
+                        </div>
+                        <button class="btn-cart w-100 mt-2 py-1 px-3"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card product-card border-0 shadow-sm position-relative">
+                    <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=400&h=200&fit=crop" class="card-img-top" alt="" />
+                    <div class="card-body">
+                        <h6 class="card-title fw-bold">Smart Watch Pro</h6>
+                        <div class="rating-stars small">★★★★★</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="price fw-bold fs-6">৳১২,৯৯৯</span>
+                            <span class="old-price small">৳১৫,০০০</span>
+                        </div>
+                        <button class="btn-cart w-100 mt-2 py-1 px-3"><i class="bi bi-cart-plus me-1"></i>Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <nav class="mt-4">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item"><a class="page-link" href="#">আগে</a></li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a class="page-link" href="#">পরে</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3"><h6 class="fw-bold mb-3">ShopBD</h6><p class="small">Bangladesh's trusted online shopping destination.</p></div>
+                <div class="col-md-3"><h6 class="fw-bold mb-3">Quick Links</h6><a href="index.html" class="small d-block mb-1">Home</a><a href="product.html" class="small d-block mb-1">Products</a><a href="signup.html" class="small d-block mb-1">Signup</a><a href="login.html" class="small d-block mb-1">Login</a></div>
+                <div class="col-md-3"><h6 class="fw-bold mb-3">Customer Service</h6><a href="#" class="small d-block mb-1">About Us</a><a href="#" class="small d-block mb-1">Return Policy</a><a href="#" class="small d-block mb-1">Contact Us</a></div>
+                <div class="col-md-3"><h6 class="fw-bold mb-3">Contact</h6><p class="small"><i class="bi bi-telephone me-2"></i>01700-000000</p><p class="small"><i class="bi bi-envelope me-2"></i>info@shopbd.com</p><p class="small mt-2">🕐 <span id="live-clock"></span></p></div>
+            </div>
+            <hr /><p class="text-center small mb-0">&copy; 2026 ShopBD. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
